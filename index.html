@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h3>Portfolio</h3>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Men <span>QALANDAROV SAMANDAR</span></h1>
+  <p id="typing"></p>
+  <button onclick="scrollToSection('projects')">Loyihalarni ko‘r</button>
+</header>
+
+<section id="about">
+  <h2>Men haqimda</h2>
+  <p>Men zamonaviy web dasturchiman (HTML, CSS, JS, DevOps,CI/CD,python).</p>
+</section>
+
+<section id="skills">
+  <h2>Ko'nikmalar</h2>
+  <div class="grid">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">Docker</div>
+    <div class="card">CI/CD</div>
+    
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Loyihalar</h2>
+  <div class="grid" id="projectList"></div>
+</section>
+
+<section id="contact">
+  <h2>Kontakt</h2>
+  <p>Email: qalandarovsamandar855@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
